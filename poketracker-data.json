@@ -1761,6 +1761,16 @@
   ],
   "sales": [
     {
+      "id": 1796081636890,
+      "name": "pokemon center eevee and sleeves",
+      "cat": "single",
+      "price": 24,
+      "cost": 0,
+      "platform": "ebay",
+      "date": "2026-11-30",
+      "notes": ""
+    },
+    {
       "id": 1795606980573,
       "name": "5 30th posters",
       "cat": "single",
