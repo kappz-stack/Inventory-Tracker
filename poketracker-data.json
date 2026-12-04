@@ -1775,6 +1775,15 @@
       "date": "2026-09-16",
       "price": 65.2,
       "notes": "30"
+    },
+    {
+      "id": 1796393973335,
+      "set": "30th EX Tin",
+      "qty": 1,
+      "type": "booster-box",
+      "date": "2026-12-04",
+      "price": 27.15,
+      "notes": ""
     }
   ],
   "sales": [
