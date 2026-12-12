@@ -1797,6 +1797,16 @@
   ],
   "sales": [
     {
+      "id": 1797081027840,
+      "name": "2 30th Booster Bundle",
+      "cat": "lot",
+      "price": 120,
+      "cost": 69.5,
+      "platform": "ebay",
+      "date": "2026-12-12",
+      "notes": ""
+    },
+    {
       "id": 1796081636890,
       "name": "pokemon center eevee and sleeves",
       "cat": "single",
