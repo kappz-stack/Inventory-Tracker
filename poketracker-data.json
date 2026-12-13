@@ -1806,6 +1806,16 @@
   ],
   "sales": [
     {
+      "id": 1797167194839,
+      "name": "FP2/3 Figure Mew/Mewtwo",
+      "cat": "single",
+      "price": 9.02,
+      "cost": 0,
+      "platform": "ebay",
+      "date": "2026-12-13",
+      "notes": "STee"
+    },
+    {
       "id": 1797167127715,
       "name": "Pitch Black ETB",
       "cat": "sealed",
