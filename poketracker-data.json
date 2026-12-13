@@ -1,6 +1,15 @@
 {
   "packs": [
     {
+      "id": 1797167109089,
+      "set": ".5 PB ETB",
+      "count": 0.5,
+      "date": "2026-12-13",
+      "price": 17.5,
+      "notes": "PB",
+      "pulls": []
+    },
+    {
       "id": 1797081059222,
       "set": "DR 3pack BListeer",
       "count": 1,
@@ -1738,15 +1747,6 @@
       "type": "blister3",
       "date": "2026-07-17",
       "price": 15.5,
-      "notes": "PB"
-    },
-    {
-      "id": 1784316737296,
-      "set": ".5 PB ETB",
-      "qty": 0.5,
-      "type": "etb",
-      "date": "2026-07-17",
-      "price": 35,
       "notes": "PB"
     },
     {
