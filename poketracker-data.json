@@ -1752,7 +1752,7 @@
     {
       "id": 1784580379156,
       "set": "Pitch Black ETB",
-      "qty": 3,
+      "qty": 2,
       "type": "etb",
       "date": "2026-07-20",
       "price": 62.91,
@@ -1805,6 +1805,16 @@
     }
   ],
   "sales": [
+    {
+      "id": 1797167127715,
+      "name": "Pitch Black ETB",
+      "cat": "sealed",
+      "price": 66,
+      "cost": 62.91,
+      "platform": "ebay",
+      "date": "2026-12-13",
+      "notes": "PB"
+    },
     {
       "id": 1797081027840,
       "name": "2 30th Booster Bundle",
