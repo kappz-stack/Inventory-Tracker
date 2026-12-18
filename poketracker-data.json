@@ -1,6 +1,15 @@
 {
   "packs": [
     {
+      "id": 1797600293741,
+      "set": "corn aco",
+      "count": 1,
+      "date": "2026-12-18",
+      "price": 31.49,
+      "notes": "",
+      "pulls": []
+    },
+    {
       "id": 1797167109089,
       "set": ".5 PB ETB",
       "count": 0.5,
