@@ -1,6 +1,15 @@
 {
   "packs": [
     {
+      "id": 1797713225733,
+      "set": "Ascended Heroes Booster Bundle",
+      "count": 1,
+      "date": "2026-12-19",
+      "price": 31.46,
+      "notes": "AH",
+      "pulls": []
+    },
+    {
       "id": 1797600293741,
       "set": "corn aco",
       "count": 1,
@@ -1338,7 +1347,7 @@
     {
       "id": 1777297189111,
       "set": "Ascended Heroes Booster Bundle",
-      "qty": 8,
+      "qty": 7,
       "type": "bundle",
       "date": "2026-04-27",
       "price": 31.46,
