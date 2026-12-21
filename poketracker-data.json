@@ -1820,6 +1820,15 @@
       "date": "2026-12-04",
       "price": 82.55,
       "notes": "BBWF"
+    },
+    {
+      "id": 1797866300321,
+      "set": "Costco Day UPC",
+      "qty": 4,
+      "type": "booster-box",
+      "date": "2026-12-21",
+      "price": 156.5,
+      "notes": "30"
     }
   ],
   "sales": [
