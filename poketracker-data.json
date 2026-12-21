@@ -1838,6 +1838,15 @@
       "date": "2026-12-21",
       "price": 156.5,
       "notes": "30"
+    },
+    {
+      "id": 1797874161655,
+      "set": "Costco AH mini tin Bunllde",
+      "qty": 2,
+      "type": "tin",
+      "date": "2026-12-21",
+      "price": 47.36,
+      "notes": "AH"
     }
   ],
   "sales": [
