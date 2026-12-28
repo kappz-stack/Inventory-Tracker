@@ -1,6 +1,15 @@
 {
   "packs": [
     {
+      "id": 1798460284880,
+      "set": "Pitch Black",
+      "count": 1,
+      "date": "2026-12-28",
+      "price": 179.2,
+      "notes": "PB",
+      "pulls": []
+    },
+    {
       "id": 1798460256124,
       "set": "Day UPC",
       "count": 1,
@@ -1203,7 +1212,7 @@
     {
       "id": 1784410936757,
       "set": "Pitch Black",
-      "qty": 4,
+      "qty": 3,
       "type": "booster-box",
       "date": "2026-06-19",
       "price": 179.2,
