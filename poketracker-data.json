@@ -1,6 +1,15 @@
 {
   "packs": [
     {
+      "id": 1798460256124,
+      "set": "Day UPC",
+      "count": 1,
+      "date": "2026-12-28",
+      "price": 271.55,
+      "notes": "",
+      "pulls": []
+    },
+    {
       "id": 1797713225733,
       "set": "Ascended Heroes Booster Bundle",
       "count": 1,
